@@ -31,11 +31,10 @@ const Header: React.FC = () => {
               <Link
                 key={item.name}
                 to={item.href}
-                className={`px-3 py-2 rounded-md text-sm font-medium transition-colors ${
-                  isActive(item.href)
-                    ? 'text-forest-green bg-forest-green/10'
-                    : 'text-dark-charcoal hover:text-forest-green hover:bg-forest-green/5'
-                }`}
+                className={`px-3 py-2 rounded-md text-sm font-medium transition-colors ${isActive(item.href)
+                  ? 'text-forest-green bg-forest-green/10'
+                  : 'text-dark-charcoal hover:text-forest-green hover:bg-forest-green/5'
+                  }`}
               >
                 {item.name}
               </Link>
@@ -60,11 +59,10 @@ const Header: React.FC = () => {
                   key={item.name}
                   to={item.href}
                   onClick={() => setIsMenuOpen(false)}
-                  className={`block px-3 py-2 rounded-md text-base font-medium transition-colors ${
-                    isActive(item.href)
-                      ? 'text-forest-green bg-forest-green/10'
-                      : 'text-dark-charcoal hover:text-forest-green hover:bg-forest-green/5'
-                  }`}
+                  className={`block px-3 py-2 rounded-md text-base font-medium transition-colors ${isActive(item.href)
+                    ? 'text-forest-green bg-forest-green/10'
+                    : 'text-dark-charcoal hover:text-forest-green hover:bg-forest-green/5'
+                    }`}
                 >
                   {item.name}
                 </Link>

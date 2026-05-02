@@ -11,13 +11,13 @@ const Treks: React.FC = () => {
 
   const filteredTreks = treks.filter(trek => {
     const matchesSearch = trek.name.toLowerCase().includes(searchTerm.toLowerCase()) ||
-                         trek.description.toLowerCase().includes(searchTerm.toLowerCase());
+      trek.description.toLowerCase().includes(searchTerm.toLowerCase());
     const matchesDifficulty = selectedDifficulty === '' || trek.difficulty === selectedDifficulty;
-    const matchesDuration = selectedDuration === '' || 
-                           (selectedDuration === 'short' && parseInt(trek.duration) <= 10) ||
-                           (selectedDuration === 'medium' && parseInt(trek.duration) > 10 && parseInt(trek.duration) <= 15) ||
-                           (selectedDuration === 'long' && parseInt(trek.duration) > 15);
-    
+    const matchesDuration = selectedDuration === '' ||
+      (selectedDuration === 'short' && parseInt(trek.duration) <= 10) ||
+      (selectedDuration === 'medium' && parseInt(trek.duration) > 10 && parseInt(trek.duration) <= 15) ||
+      (selectedDuration === 'long' && parseInt(trek.duration) > 15);
+
     return matchesSearch && matchesDifficulty && matchesDuration;
   });
 
@@ -35,7 +35,7 @@ const Treks: React.FC = () => {
             Discover Nepal's Best Treks
           </h1>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-            From the iconic Everest Base Camp to hidden gems like Mardi Himal, 
+            From the iconic Everest Base Camp to hidden gems like Mardi Himal,
             explore our carefully curated collection of trekking adventures.
           </p>
         </motion.div>
@@ -56,7 +56,7 @@ const Treks: React.FC = () => {
                 placeholder="Search treks..."
                 value={searchTerm}
                 onChange={(e) => setSearchTerm(e.target.value)}
-                className="w-full pl-10 pr-4 py-3 border border-gray-200 rounded-xl focus:ring-2 focus:ring-forest-green focus:border-transparent"
+                className="w-full pl-10 pr-4 py-3 border border-gray-200 rounded-xl outline-none"
               />
             </div>
 
@@ -66,7 +66,7 @@ const Treks: React.FC = () => {
               <select
                 value={selectedDifficulty}
                 onChange={(e) => setSelectedDifficulty(e.target.value)}
-                className="pl-10 pr-8 py-3 border border-gray-200 rounded-xl focus:ring-2 focus:ring-forest-green focus:border-transparent bg-white"
+                className="pl-10 pr-8 py-3 border border-gray-200 rounded-xl bg-white outline-none"
               >
                 <option value="">All Difficulties</option>
                 <option value="Easy">Easy</option>
@@ -81,7 +81,7 @@ const Treks: React.FC = () => {
               <select
                 value={selectedDuration}
                 onChange={(e) => setSelectedDuration(e.target.value)}
-                className="px-4 py-3 border border-gray-200 rounded-xl focus:ring-2 focus:ring-forest-green focus:border-transparent bg-white"
+                className="px-4 py-3 border border-gray-200 rounded-xl bg-white outline-none"
               >
                 <option value="">All Durations</option>
                 <option value="short">Short (≤10 days)</option>

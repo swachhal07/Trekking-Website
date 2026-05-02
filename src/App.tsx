@@ -1,6 +1,7 @@
 import React from 'react';
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import Header from './components/Header';
+import ScrollToTop from './components/ScrollToTop';
 import Footer from './components/Footer';
 import Home from './pages/Home';
 import Treks from './pages/Treks';
@@ -14,6 +15,7 @@ function App() {
   return (
     <Router>
       <div className="min-h-screen bg-off-white">
+        <ScrollToTop />
         <Header />
         <main>
           <Routes>

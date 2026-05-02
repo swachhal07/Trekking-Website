@@ -9,7 +9,7 @@ const Footer: React.FC = () => {
           {/* Company Info */}
           <div>
             <div className="flex items-center space-x-2 mb-4">
-              <Mountain className="h-8 w-8 text-sky-blue" />
+              <Mountain className="h-8 w-8 text-forest-green" />
               <span className="text-xl font-bold">Encounter Destination</span>
             </div>
             <p className="text-gray-300 mb-4">
@@ -18,9 +18,9 @@ const Footer: React.FC = () => {
             </p>
             <div className="flex space-x-4">
               <Facebook className="h-5 w-5 text-gray-400 hover:text-sky-blue cursor-pointer transition-colors" />
-              <a 
-                href="https://www.instagram.com/encounterdestination/" 
-                target="_blank" 
+              <a
+                href="https://www.instagram.com/encounterdestination/"
+                target="_blank"
                 rel="noopener noreferrer"
                 className="hover:text-sky-blue transition-colors"
               >
@@ -73,7 +73,7 @@ const Footer: React.FC = () => {
 
         <div className="border-t border-gray-700 mt-8 pt-8 text-center">
           <p className="text-gray-400">
-            © 2025 Encounter Destination. All rights reserved. Made By SwachX.
+            © 2026 Encounter Destination. All rights reserved. Made By Swachhal.
           </p>
         </div>
       </div>

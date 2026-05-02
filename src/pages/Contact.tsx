@@ -3,8 +3,7 @@
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import {
-  Mail, Phone, MapPin, Clock, Send, User, Calendar,
-  Users, Mountain, MessageSquare
+  Mail, Phone, MapPin, Clock, Send
 } from 'lucide-react';
 
 const Contact: React.FC = () => {
