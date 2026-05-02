@@ -124,15 +124,15 @@ const Contact: React.FC = () => {
 
               {formStep === 1 && (
                 <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} className="space-y-4">
-                  <input type="text" name="name" required placeholder="Full Name" value={formData.name} onChange={handleInputChange} className="w-full px-4 py-3 border border-gray-300 rounded-xl" />
-                  <input type="email" name="email" required placeholder="Email Address" value={formData.email} onChange={handleInputChange} className="w-full px-4 py-3 border border-gray-300 rounded-xl" />
-                  <input type="tel" name="phone" placeholder="Phone Number" value={formData.phone} onChange={handleInputChange} className="w-full px-4 py-3 border border-gray-300 rounded-xl" />
+                  <input type="text" name="name" required placeholder="Full Name" value={formData.name} onChange={handleInputChange} className="w-full px-4 py-3 border border-gray-300 rounded-xl outline-none" />
+                  <input type="email" name="email" required placeholder="Email Address" value={formData.email} onChange={handleInputChange} className="w-full px-4 py-3 border border-gray-300 rounded-xl outline-none" />
+                  <input type="tel" name="phone" placeholder="Phone Number" value={formData.phone} onChange={handleInputChange} className="w-full px-4 py-3 border border-gray-300 rounded-xl outline-none" />
                 </motion.div>
               )}
 
               {formStep === 2 && (
                 <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} className="space-y-4">
-                  <select name="trek" value={formData.trek} onChange={handleInputChange} required className="w-full px-4 py-3 border border-gray-300 rounded-xl">
+                  <select name="trek" value={formData.trek} onChange={handleInputChange} required className="w-full px-4 py-3 border border-gray-300 rounded-xl outline-none">
                     <option value="">Select a trek</option>
                     <option value="everest">Everest Base Camp</option>
                     <option value="annapurna">Annapurna Circuit</option>
@@ -141,7 +141,7 @@ const Contact: React.FC = () => {
                     <option value="manaslu">Manaslu Circuit</option>
                     <option value="custom">Custom Trek</option>
                   </select>
-                  <select name="groupSize" value={formData.groupSize} onChange={handleInputChange} required className="w-full px-4 py-3 border border-gray-300 rounded-xl">
+                  <select name="groupSize" value={formData.groupSize} onChange={handleInputChange} required className="w-full px-4 py-3 border border-gray-300 rounded-xl outline-none">
                     <option value="">Select group size</option>
                     <option value="1">Solo</option>
                     <option value="2">Couple</option>
@@ -149,13 +149,13 @@ const Contact: React.FC = () => {
                     <option value="6-10">6-10</option>
                     <option value="10+">10+</option>
                   </select>
-                  <input type="date" name="preferredDate" value={formData.preferredDate} onChange={handleInputChange} className="w-full px-4 py-3 border border-gray-300 rounded-xl" />
+                  <input type="date" name="preferredDate" value={formData.preferredDate} onChange={handleInputChange} className="w-full px-4 py-3 border border-gray-300 rounded-xl outline-none" />
                 </motion.div>
               )}
 
               {formStep === 3 && (
                 <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} className="space-y-4">
-                  <textarea name="message" value={formData.message} onChange={handleInputChange} rows={4} placeholder="Message..." className="w-full px-4 py-3 border border-gray-300 rounded-xl" />
+                  <textarea name="message" value={formData.message} onChange={handleInputChange} rows={4} placeholder="Message..." className="w-full px-4 py-3 border border-gray-300 rounded-xl outline-none" />
                 </motion.div>
               )}
 
